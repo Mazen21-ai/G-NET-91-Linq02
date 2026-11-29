@@ -132,3 +132,6 @@ foreach (var name in concatenatedNames)
 var zippedPairs = products.Zip(customers, (p, c) => $"{p.ProductName} - {c.CustomerName}");
 foreach (var pair in zippedPairs)
     Console.WriteLine(pair);
+
+
+
